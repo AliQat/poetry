@@ -46,6 +46,10 @@
     {
       "id": "unknown",
       "title": "?????"
+    },
+    {
+      "id": "one-to-two-to-one",
+      "title": "One to Two to One"
     }
   ],
   "characters": [
@@ -75,7 +79,7 @@
       "name": "Eris",
       "opinion": "Like",
       "change": "Worsened",
-      "updated": "2026-11-29"
+      "updated": "2026-12-13"
     },
     {
       "id": "foody",
@@ -110,7 +114,7 @@
       "name": "Nettle",
       "opinion": "Adore",
       "change": "Improved",
-      "updated": "2026-10-25"
+      "updated": "2026-12-13"
     },
     {
       "id": "nikolai",
@@ -194,7 +198,7 @@
       "id": "eris--the-trial",
       "character": "eris",
       "session": "the-trial",
-      "text": "Stanza #1\nNo thunder ever struck the earth so quick\nNo lightning ever flashed the air so bright\nThan this tall warrior iron clad knick\nOf the lady that flowed like oceans bight\nI was gone 'fore any could light candle wick\nYet the stud took more hits than any could fight\nThe heavens seemed to tremble, hell to shake\nAs thier two swords clashed for survivals sake\n\nStanza #2\nThe heat rose high and our hero laid low\nA sight as alien as snow to hell\nEvery fiber screamed in all of my know\nFor losing that knight is to honor sell\nMy blade stood taught to my side in a stow\nWhether they would stand only Maeve could tell\nDelusional you are if you think them\nOne less hard than a good diamond gem"
+      "text": "Stanza #3\nNo thunder ever struck the earth so quick\nNo lightning ever flashed the air so bright\nThan this tall warrior iron clad knick\nOf the lady that flowed like oceans bight\nI was gone 'fore any could light candle wick\nYet the stud took more hits than any could fight\nThe heavens seemed to tremble, hell to shake\nAs thier two swords clashed for survivals sake\n\nStanza #4\nThe heat rose high and our hero laid low\nA sight as alien as snow to hell\nEvery fiber screamed in all of my know\nFor losing that knight is to honor sell\nMy blade stood taught to my side in a stow\nWhether they would stand only Maeve could tell\nDelusional you are if you think them\nOne less hard than a good diamond gem"
     },
     {
       "id": "foody--first-star-i-see-tonight",
@@ -273,6 +277,12 @@
       "character": "tr-177",
       "session": "unknown",
       "text": "Stanza #1\nBOOOM!!!!! \n'Apparently.... I hope I do not explode'"
+    },
+    {
+      "id": "nettle-unknown",
+      "character": "nettle",
+      "session": "one-to-two-to-one",
+      "text": "Stanza #11\nThere is a fledgling, fallen ere it flew,\nThat calls all night toward a silent tree;\nIt knows not if the nest it calls unto\nWas ever its; and still calls, ceaselessly.\nI heard that crying in thy voice, and knew\nThe self-same frost that once had fallen on me;\nFor I, too, was a bird beneath a bough\nWhose one song ceased. In thee I hear it now.\n\nStanza #12\nSo I, a crooked tree upon a stave,\nHeld out one bough; and thou, the wind, the wild,\nThat never yet to any branch was slave,\nDidst settle there, as gentle as a child.\nThy thorns did prick, as roses' do, and gave\nMore sweetness for the sting. One raindrop, mild,\nFell out of thee. I held, as shores hold seas:\nNot to possess, but so the wave may ease.\n\nStanza #13\nThe swallow owes no eave its coming-home;\nThe moon owes not her silver to the tide;\nThe siren keeps no promise on the foam,\nAnd none may bid the falling star abide.\nYet thou, of all the wild things 'neath the dome,\nDidst choose my hearth, and sit thee down beside.\nO, what is spring to one who's wintered long?\n'Tis this: a wild thing staying for a song.\n\nStanza #14\nNow is my breast a hearth new-lit, and bright\nAs is the moon above a frozen mere;\nAnd I, who made a cloister of the night,\nFind morning in my house, and hold it dear.\nO, let the winter never end tonight;\nLet cock forget to crow, and dawn to peer.\nStay, as the ivy stays upon the stone;\nFor I am warm, who long was cold alone."
     }
   ]
 }
