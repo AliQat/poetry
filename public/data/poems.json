@@ -1,0 +1,278 @@
+{
+  "title": "Foody's Notebook",
+  "subtitle": "",
+  "note": "I plan on adding a lot more people, even NPCs but this takes a really long time to write. So bear with me",
+  "sessions": [
+    {
+      "id": "first-star-i-see-tonight",
+      "title": "First Star I See Tonight"
+    },
+    {
+      "id": "the-dry-well",
+      "title": "The Dry Well"
+    },
+    {
+      "id": "destroy-the-twin-towers",
+      "title": "Destroy the Twin Towers"
+    },
+    {
+      "id": "keith-returns",
+      "title": "Keith Returns"
+    },
+    {
+      "id": "foody-finally-turns-green",
+      "title": "Foody finally turns green"
+    },
+    {
+      "id": "an-account-of-all",
+      "title": "An Account of All"
+    },
+    {
+      "id": "the-cult-of-sor-ket-part-2-the-happy-dictator",
+      "title": "The Cult of Sor'Ket, Part 2: The Happy Dictator"
+    },
+    {
+      "id": "the-cult-of-sor-ket-part-4-delirium",
+      "title": "The Cult of Sor'Ket, Part 4: Delirium"
+    },
+    {
+      "id": "the-trial",
+      "title": "The Trial"
+    },
+    {
+      "id": "untitled",
+      "title": "…"
+    },
+    {
+      "id": "unknown",
+      "title": "?????"
+    }
+  ],
+  "characters": [
+    {
+      "id": "alfons",
+      "name": "Alfons",
+      "opinion": "Like",
+      "change": "Improved",
+      "updated": "2026-10-25"
+    },
+    {
+      "id": "charlotte",
+      "name": "Charlotte",
+      "opinion": "Like",
+      "change": "No Change",
+      "updated": "2026-10-25"
+    },
+    {
+      "id": "dani",
+      "name": "Dani",
+      "opinion": "Adore",
+      "change": "No Change",
+      "updated": "2026-11-29"
+    },
+    {
+      "id": "eris",
+      "name": "Eris",
+      "opinion": "Like",
+      "change": "Worsened",
+      "updated": "2026-11-29"
+    },
+    {
+      "id": "foody",
+      "name": "Foody",
+      "opinion": "Dislike",
+      "change": "Improved",
+      "updated": "2026-10-25"
+    },
+    {
+      "id": "kaspar",
+      "name": "Kaspar",
+      "opinion": "Neutral",
+      "change": "Improved",
+      "updated": "2026-09-14"
+    },
+    {
+      "id": "malachi",
+      "name": "Malachi",
+      "opinion": "Like",
+      "change": "No Change",
+      "updated": "2026-11-29"
+    },
+    {
+      "id": "maeve",
+      "name": "Maeve",
+      "opinion": "Neutral",
+      "change": "Never Met",
+      "updated": "2026-11-29"
+    },
+    {
+      "id": "nettle",
+      "name": "Nettle",
+      "opinion": "Adore",
+      "change": "Improved",
+      "updated": "2026-10-25"
+    },
+    {
+      "id": "nikolai",
+      "name": "Nikolai",
+      "opinion": "Neutral",
+      "change": "No Change",
+      "updated": "2026-09-14"
+    },
+    {
+      "id": "sherry",
+      "name": "Sherry",
+      "opinion": "Acquaintance",
+      "change": "No Change",
+      "updated": "2026-09-14"
+    },
+    {
+      "id": "tr-177",
+      "name": "TR-177",
+      "opinion": "Neutral",
+      "change": "Never Met",
+      "updated": "2026-09-06"
+    },
+    {
+      "id": "zhannur",
+      "name": "Zhannur",
+      "opinion": "Like",
+      "change": "Improved",
+      "updated": "2026-08-31"
+    }
+  ],
+  "poems": [
+    {
+      "id": "alfons--first-star-i-see-tonight",
+      "character": "alfons",
+      "session": "first-star-i-see-tonight",
+      "text": "Stanza #1\nAlfons, a knight I met as we made haste\nUp to a mountain frigid, harsh, and cold.\nI kept my distance, wary and straight-faced,\nFor strangers' oaths are cheap, and quickly told.\nBut in the fight no moment did he waste;\nHis sword was sure, his bearing brave and bold.\nAnd so my wariness began to thaw;\nI thought him truest knight I ever saw.\n\nStanza #2\nWe came to Margot's church to claim our pay,\nAnd I, still marveling, spoke of the spell\nOf magic we had seen along the way.\nHe turned on me, and how that knight did yell!\nHe bared old scars where lightning burned its say;\nI'd hear no more, I said, and sulked; then fell\nHis open palm upon my cheek, a blow\nNo knight should deal, nor any friend bestow."
+    },
+    {
+      "id": "alfons--the-dry-well",
+      "character": "alfons",
+      "session": "the-dry-well",
+      "text": "Stanza #3\nWe left the train; Alfons walked close behind,\nA man I'd made my mind up to ignore.\nHe spoke first, and to my surprise, was kind:\nHe begged my pardon for the slap before.\nI said that slap had sealed a deal, and signed\nThat only deeds, not words, could trust restore.\nMy words had found a nerve and struck it ill;\nHis gaze went cold, and both of us fell still.\n\nStanza #4\nWithin the fog my senses went astray,\nAnd from outside myself I watched him take\nMy body up and bear it, come what may,\nThrough mist and stone, as though it might just break.\nI woke and gave'm thanks. Beasts then barred our way,\nAnd he, blade sheathed, chose reason for their sake.\nAlfons treats beasts with patience, that I saw;\nWhere was it when his hand outran his jaw?"
+    },
+    {
+      "id": "alfons--keith-returns",
+      "character": "alfons",
+      "session": "keith-returns",
+      "text": "Stanza #5\nhmm? What is this feeling upon my cheek\nThe sting that once stung now soft and gone faint\nHas this Alphons changed? Or have I gone weak?\nHis words are simple and such is I paint\nThat this hulking knight early seemed. Unique\nI pegged you, knight, you and I are no saint\nAlphons. my words escape so I hope I,\nCould see us looking one day, eye to eye\n\nStanza #6\nhmm? The way your eyes follow, they are tired\nThey check wall to wall and scout each of us\nHurt before? Perhaps a friendship retired?\nnonethless I worry the more we cuss\nThe more I feel apathy roots we sired\nMay our time together shed all to dust?\nAlphons for my words fail me deeply so\nI think we are closer than either know"
+    },
+    {
+      "id": "alfons--foody-finally-turns-green",
+      "character": "alfons",
+      "session": "foody-finally-turns-green",
+      "text": "Stanza #7\nKnight of quick temper do you oggle me?\nWhen you look me up and down I must ask\nAm I, friend, what you call a \"sight to see\"?\nwhy watch from another plane? just to basque?\nAre you thinking of me? counting to three?\nWishing I appear so you doff your mask?\nI know I make you weak but I didn't think\nYou'd be prying on my personals and wink\n\nStanza #8\nOh how I enjoy teasing you, giant\nMay fate say that we can work together\nExcuse my heart being noncompliant\nmay we duel and you hold above nether\nYour eyes grow weary with all reliant\nEven when all that weight is all aether\nIt is fine if you want to look at me\nRest those eyes and may they like what they see"
+    },
+    {
+      "id": "charlotte--first-star-i-see-tonight",
+      "character": "charlotte",
+      "session": "first-star-i-see-tonight",
+      "text": "Stanza #1\nThe tiefling's charms were plain for all to see:\nA quaint and pretty dress, a face so kind,\nHer eyes alight with joy and easy glee.\nHer presence in our ranks I did not mind;\nShe helped me make acquaintance, cheerfully,\nA favor of a sort one bears in mind.\nCharlotte's her name, and fitting, so it is,\nFor that good name reminds me now of *his*\n\nStanza #2\nShe spoke plain and direct in her diction,\nYet still she held things back, and I could tell.\nHer interests seemed stranger than fiction:\nput many pairs beneath a cupid's spell.\n\"Who am I to bar love's jurisdiction?\nThe gods know well my dear one I did sell.\"\nNo creature has there been so wholly calm\nThat made each old mistake cry out for balm."
+    },
+    {
+      "id": "dani--first-star-i-see-tonight",
+      "character": "dani",
+      "session": "first-star-i-see-tonight",
+      "text": "Stanza #1\nA person of few words, and stoic at that,\nShe wore but black and white, her features pale;\nLong-armed, with weeping paint, and lithe as a cat,\nA calm so still one might mistake it stale;\nBut know, when I say so, she played no flat,\nFor every note and chord she struck in scale.\nBe that as it may, she took but ill of me,\nAnd veiled his warning where I could not see.\n\nStanza #2\nIn battle she enchanted, as it were,\nFor spells and aid her melodies bestowed;\nHer actions wise, performed within a blur;\nAs tensions strung up high, she deftly sewed\nA tune so swell it caused the possessed to stir,\nMere business as usual, while her strength glowed.\nThis Dani, with her face of painted bawl,\nMay have what it takes to unite us all."
+    },
+    {
+      "id": "dani--the-dry-well",
+      "character": "dani",
+      "session": "the-dry-well",
+      "text": "Stanza #3\nUpon a new day, off the train we walked;\nI blitzed ahead, ignoring him I fought.\nTo speak with him, she knew full well I balked.\nAnd soon a place below the earth I sought,\nTo investigate the ink where my heart flocked;\nTo my delight, her grace my interest bought.\nFor she who once mistook me for a prude\nNow wished no longer take me to exclude.\n\nStanza #4\nI feel so strange around you, Dani Malice,\nI feel close, held tight, yet know not who you are;\nI feel hurt, though you've shown me nothing callous;\nI feel scared, since I glimpsed you in that crystal bazaar.\nWhat I saw of you in that blackened palace\nHas left me with a flavor most bizarre.\nBut matters not what I feel, I'll face you true,\nAnd learn what frightens me, and what to eschew."
+    },
+    {
+      "id": "eris--the-cult-of-sor-ket-part-2-the-happy-dictator",
+      "character": "eris",
+      "session": "the-cult-of-sor-ket-part-2-the-happy-dictator",
+      "text": "Stanza #1\nthey held thierself and sword alike up high;\nA presence welcome, were they on my side.\nThey crouched down low, and then, with gestured sigh,\nDecreed me of no class, but instinct lied.\nI signed my answer back in kind; we tie\nA knot of friendship both of us abide.\nTheir hastiness brought nothing but pure joy\nJust the kind of soul I'd yearn to annoy.\n\nStanza #2\nIn watching them fight I noticed their skill\nRavenous, their kind; I'd pegged them, I knew.\nFor even as they slashed their foes to kill,\nTheir blood, caught by their bulk, curtsied askew.\nYet there was something in their further still,\nPast armor and past what their face could brew.\nThere has to be a certain reason why\nTheir visage with convention won't comply."
+    },
+    {
+      "id": "eris--the-trial",
+      "character": "eris",
+      "session": "the-trial",
+      "text": "Stanza #1\nNo thunder ever struck the earth so quick\nNo lightning ever flashed the air so bright\nThan this tall warrior iron clad knick\nOf the lady that flowed like oceans bight\nI was gone 'fore any could light candle wick\nYet the stud took more hits than any could fight\nThe heavens seemed to tremble, hell to shake\nAs thier two swords clashed for survivals sake\n\nStanza #2\nThe heat rose high and our hero laid low\nA sight as alien as snow to hell\nEvery fiber screamed in all of my know\nFor losing that knight is to honor sell\nMy blade stood taught to my side in a stow\nWhether they would stand only Maeve could tell\nDelusional you are if you think them\nOne less hard than a good diamond gem"
+    },
+    {
+      "id": "foody--first-star-i-see-tonight",
+      "character": "foody",
+      "session": "first-star-i-see-tonight",
+      "text": "Stanza #1\nI kept my counsel until I had grown,\nAnd thought, \"May gladder times be drawing near\"\n\"Yet what am I? A derelict, unknown,\"\n\"Ambition left, but purse and title bare.\"\n\"If I? Could I? Have I?\" I simply drone,\nAnd carry on my work until I stare\nInto the mirror at the man I am;\nWho threw away all that he loved for glam.\n\nStanza #2\n\"But I am not so selfish, understand\"\n\"To cure the sick and earn one's coin are not\"\n\"At odds, and yet they seldom seem to band.\"\n\"Charlowe, that vapid sot, has never thought\"\n\"Of coin, nor worried for his horrid brand\"\nCharlowe, dear master — his research he bought!\nLend me your ears for but a few more rhymes,\nAnd I'll recount that charlatan's foul crimes!"
+    },
+    {
+      "id": "foody--untitled",
+      "character": "foody",
+      "session": "untitled",
+      "text": "Stanza #3\nI made a promise to recount his crimes\nThat promise, though, must wait a little while,\nA feeling I must vent 'fore it sublimes,\nA feeling bubbled up from something vile,\nAnd fearful, how it takes me all, ofttimes;\nThis feeling hurts, like skin against a file.\nThis feeling sears my skin and leaves me sore,\nThis feeling hurts past what I can ignore.\n\nStanza #4\nIt aches, it burns, sings all that I abhor:\nHer mind, her skin, the little life we bore,\nThe times I studied down beside the shore,\nHer thoughts of me, her scream, her roar,\nThe nights I waked till four,\nYour voice___ that I'd ignore__\nSo let it stand, in ink, that I..."
+    },
+    {
+      "id": "malachi--destroy-the-twin-towers",
+      "character": "malachi",
+      "session": "destroy-the-twin-towers",
+      "text": "Stanza #1\nA pageant held for elven grace of face,\nWhere sister towers reigned nine summers long;\nWe came on spiteful coin to take their place,\nAnd brought Malachi, painted, to the throng.\nHis kohl was drawn with such a steady trace,\nHis silver at his throat sang like a song,\nThat I, who came to sabotage a prize,\nForgot the twins, and could not move my eyes.\n\nStanza #2\nTwo hundred years and forty wear him well;\nA father's name he labours to be shown,\nA mother's silver chalice, all to tell\nOf her who left him; this much I have known.\nThe rest I noted, and I bid it dwell\nBeneath my glove, with what I keep alone.\nFor he is fair, and I am long foresworn:\nOne page he's owed, and this one shall be torn."
+    },
+    {
+      "id": "maeve--the-cult-of-sor-ket-part-4-delirium",
+      "character": "maeve",
+      "session": "the-cult-of-sor-ket-part-4-delirium",
+      "text": "Stanza #1\nWhile connection to thine self oft off 'ere\nSeldom I speak notes for servants as them\nThou carries more than eyes aloft, scoff near\nAt visage of those who all good condemn\nMoral concensus do doff, cough and sneer\nGrowing plants afford not cuts to their stem\nNor shall I think thou'd allow this the same\nTake not words an elf who knowst none but name\n\nStanza #2\nEnough of my thoughts on who thou must be\nTime for some gossip as thou have a knack\nTo know fate at all times seemst bring us tea\nAnd true it was, every time, back to back\nLast time I seen one such as thou may see\nThey were a charlataan a benign qauck\nMay our paths cross more often as it's fun\nPray, help me find when Charlowe's story's done?"
+    },
+    {
+      "id": "nettle--the-dry-well",
+      "character": "nettle",
+      "session": "the-dry-well",
+      "text": "Stanza #1\nA troubling outlier, bent on panache\nA proper headache Nettle doth inflict.\nMy times of princely nots and needs to quash\nPlacate I, and my research doth constrict.\nI seldom stoop to what my hands can't wash;\nYet not my privy to judge what they nick.\nSo problematic, wholly they're unruly,\nFor when they fell on me, I startled truly.\n\nStanza #2\nWhen once their visage came for me to see;\nTheir voice came first; but now I've them to bear;\nThey of thin body, odd of skull, and free,\nThey of formations fit to draw a glare,\nThey of a windy nature, soon debris,\nIn all I can account, odd past compare.\nThis one who causes me such trouble, ho!\nTheir foe I'd shy to be, and that I know."
+    },
+    {
+      "id": "nettle--destroy-the-twin-towers",
+      "character": "nettle",
+      "session": "destroy-the-twin-towers",
+      "text": "Stanza #3\nWhere I had counted subtlety our friend,\nAnd thought a sabotage a quiet art,\nCame Nettle, who on stealth would not depend,\nAnd played the hall like some untuned cart.\nWhat plans we laid she did not so much bend\nAs set alight and scatter, part from part;\nAnd I, who prize a method and a line,\nStood in the wreckage, counting what was mine.\n\nStanza #4\nAnd yet the towers fell. I'll grant her that.\nThe judges wept, the sisters fled the stage,\nThe crowd, in uproar, never guessed whereat\nThe trouble came, nor turned to her its rage.\nShe grinned as one who'd landed where she sat,\nAnd I could not, for pride, admit her sage.\nA pest, a peril, and a passing storm;\nThe room she leaves is never as it was warm."
+    },
+    {
+      "id": "nettle--keith-returns",
+      "character": "nettle",
+      "session": "keith-returns",
+      "text": "Stanza #5\nA wellness call upon an old dame's door\nDid cast us into puzzles not our own;\nAnd there returned the lover from before\nTo rip the shadow from the flesh it's grown.\nI stayed his hand; I've seen a surgeon's gore\nWhere host and guest alike are overthrown.\nYet one there stood who'd let the ripping be,\nAnd named the blood of Nettle's kills on me.\n\nStanza #6\nOf Sherry, then: a musket and a rule,\nAn arm of wrought device, a tongue of ash,\nWho names herself a poison and a fool\nAnd drowns her ward's misdeeds in ale, awash.\nI turned her barrel; she, in turn, was cruel,\nAnd true: that blood is mine as well to wash.\nI wronged her not by hand but by my eye;\nI watched a wonder where she watched one die."
+    },
+    {
+      "id": "nettle--an-account-of-all",
+      "character": "nettle",
+      "session": "an-account-of-all",
+      "text": "Stanza #7\nNettle the abyss 'pon those eyes doth swell\nstirs within me, images of those ill\nI speak to you in plane tongue, mind unwell\nNettle, Friend, I've reason to fear you still\nMy actions to you seem a likely sell\nBut you know I would respect yer freewill\nYour condition is an intrigue indeed\nYet you're my only hope and only lead\n\nStanza #8\nHags and shadows seem to be common fey\nTricks they play 'pon my mind it seems to me\nThey wish to confuse me of night and day\nFine, Nettle, I'll follow your lead and see\nBut I do hope you'd let me have my say\nI know not what to do, to try, decree\nNettle your words mean much to my own life\nBut Those Abscences of yours cut deeper than a knife\n\nStanza #9\nThey hurt they sting and above else and all\nThey make me feel like I'm a fool, a thrall!\nIt is not you who seems to hate to stall\nI peg you'd not consider me withal\nI wish to be a simple friend to call\nWhy must you make my ppor heart twist and bawl?\nIt is not a request I make of you\nI know I must simply improve\n\nStanza #10\nDisrespectful dissication of hags\nI did commit and thus I'm no better\nThan my rival Charlowe and his cruel tags\nThere is no apology 'pon letter\nThat can fix a moment where my hand lags\nBehind my mind, and I lone her debtor\nI gave it back and said my peice, I did\nAnd now there is no secret I have hid"
+    },
+    {
+      "id": "nikolai--first-star-i-see-tonight",
+      "character": "nikolai",
+      "session": "first-star-i-see-tonight",
+      "text": "Stanza #1\nThey yet const change evermore, shifty one\nCan't trust nor heed their words on and about\nTheir eyes trace like a creature soon to stun\nCoward seems favored but guilds sends to bout\nCoward they may be, yet I gleamed be fun\nThe way their fur stands from the way they shout\nThey gaze 'pon me, seems they've a mind to say\nGenuine my trust in their thoughts be gay\n\nStanza #2\nAs I shivered 'pon this sharp mountain air\nThey walked slow and stared on every stop\nTheir proved of use as I envied their care\nOr lack thereof, ye they seem of a crop\nThey accompany all with jokes to spare\nbut when a sneeze came through, their form did swap\nStunned to such a degree, my speech did flee\nThis trick brought to mind one Michal Bekinski"
+    },
+    {
+      "id": "sherry--first-star-i-see-tonight",
+      "character": "sherry",
+      "session": "first-star-i-see-tonight",
+      "text": "Stanza #1\nWell this one seems quite attractive to some\nHer maturity shows though hidden behind\nA veil of what I 'sume's caution to chum\nLike I who is strange to them in whole kind\n'Good she is! odd they are?' of two minds hum\n'Do not get too close to them' so I whined\n'You, Foody, will get to know who they are\nand before you know you'd see feather'n'tar'\n\nStanza #2\n'Oh? A brave tiefling who seems to piss off\nThe same knight who swung himself 'pon my cheek?\nThat brute who seemed a hair short of a goff\nSherry's mouth did run and harsher did speak\nOf the ill display that Alfons did cough\nThough that hatred is gone, and such, stood meek.\nShe held her own 'gainst a knight impolite\nThough I pray we'll not seek another fight'"
+    },
+    {
+      "id": "sherry--the-dry-well",
+      "character": "sherry",
+      "session": "the-dry-well",
+      "text": "Stanza #3\nO' brave tiefling we meet once again here\nThough the old oaf which you seem to attend,\nRegardless of the fact he wore a leer\nOdd how people are and where they pretend,\nOdd how you seem to teeter twixt foe'n'peer\nYet I counted on none else but you friend,\nTo cover the strings that alphons fails to\nAnd prove that you are worthy of mine virtue\n\nStanza #4\nNo words you said were wrong and quite astute\nSmirk upon my face sharp as a curved moon\nMy trust in you well and hard to refute\n'Tis why you had the rope in 'round me strewn\nHow you helped is a fact none can dispute\nEspecially when sleep took me too soon\nO' Sherry I think on you I depend\nAs all's eyes 'pon me seem eager to rend"
+    },
+    {
+      "id": "sherry--keith-returns",
+      "character": "sherry",
+      "session": "keith-returns",
+      "text": "Stanza #5\nLet us house no pretense, no false feeling\nLet us house no fear, I exsanguinate\nLet us house no anger, no fist clenching\nLet us house no hate, I agglutinate\nLet us house no sorrow, no eyes weeping\nLet us house no wrongs, I habituate\nSever myself. from all. I have well learned\nBut you Sherry? True appal! is it earned?\n\nStanza #6\nTo have such hate in your heart for a life?\nTo have such detestation to a friend?\nThere must be something I missed, a strife!\nYou fired at me, eager to have her penned\nThough a bullet struck me, my mind was rife\n\"Trust just myself... Is This our friendships end?\"\nNay! I promised _them_ to halt malignance\nI shall due what it takes. Due diligence!"
+    },
+    {
+      "id": "tr-177--unknown",
+      "character": "tr-177",
+      "session": "unknown",
+      "text": "Stanza #1\nBOOOM!!!!! \n'Apparently.... I hope I do not explode'"
+    }
+  ]
+}
